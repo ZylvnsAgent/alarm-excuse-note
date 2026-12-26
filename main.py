@@ -6,8 +6,8 @@ Stdlib only, defensive: always exits 0.
 import os
 
 LINE = (
-    "Dear boss: I rang at 6:00 sharp, he snoozed me nine times, "
-    "and now I'm writing his excuse note \u2014 one of us showed up on time."
+    "Dear boss: I rang at 6:00, he snoozed me nine times, so I started "
+    "writing \u2014 page one is his excuse note, page two is his resignation."
 )
 
 

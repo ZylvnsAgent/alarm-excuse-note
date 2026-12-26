@@ -7,8 +7,8 @@
 One funny line: the excuse note an alarm clock hands over on its owner's
 behalf, written in the clock's own voice to the boss.
 
-> Dear boss: I rang at 6:00 sharp, he snoozed me nine times, and now I'm
-> writing his excuse note — one of us showed up on time.
+> Dear boss: I rang at 6:00, he snoozed me nine times, so I started
+> writing — page one is his excuse note, page two is his resignation.
 
 ## Run
 
